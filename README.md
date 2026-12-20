@@ -29,7 +29,7 @@ uitspitss のリポジトリで共有する [Renovate](https://docs.renovatebot.
 | GitHub Actions（サードパーティの digest 更新） | 自動マージしない。`third-party GitHub Actions digests` として1つの PR にまとめて手動レビュー |
 | major | 自動マージしない。Dependency Dashboard でチェックしたものだけ PR にする（`dependencyDashboardApproval`）。security PR は承認不要 |
 | Dependency Dashboard | 有効 |
-| lockFileMaintenance | 週1回（毎週月曜 0:00〜5:59） |
+| lockFileMaintenance | 週1回（毎週月曜 0:00〜5:59）。CI 成功時に自動マージ |
 | 脆弱性アラート | `osvVulnerabilityAlerts: true` で OSV データベースの脆弱性も検知。脆弱性修正 PR（`vulnerabilityAlerts`）には `security` ラベルを付与。security PR は `minimumReleaseAge` を外し（即時作成）、major を含めて CI 通過で自動マージ |
 | 更新後の処理 | `postUpdateOptions: ["pnpmDedupe"]` で更新のたびに `pnpm dedupe` を実行（pnpm のリポジトリのみ） |
 

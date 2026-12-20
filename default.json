@@ -19,7 +19,8 @@
   },
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["* 0-5 * * 1"]
+    "schedule": ["* 0-5 * * 1"],
+    "automerge": true
   },
   "packageRules": [
     {
